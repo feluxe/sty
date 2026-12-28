@@ -30,6 +30,7 @@ Example("copy")
 from sty import RgbFg, Style, fg
 
 fg_copy = fg.copy()
+assert str(fg_copy.red) == str(fg.red) != ""
 fg_no_copy = fg
 
 fg.orange = Style(RgbFg(255, 200, 35))
