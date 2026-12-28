@@ -35,6 +35,9 @@ class Style(str):
         setattr(new_cls, "rules", rules)
         return new_cls
 
+    def __getnewargs_ex__(self):
+        return (), {"value": str(self)}
+
 
 def _render_rules(
     renderfuncs: Renderfuncs,
